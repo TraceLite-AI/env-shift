@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "env-shift"
+version = "0.1.0"
+description = "Universal Counterfactual OS Shift Compiler, Operator Registry, and 4-State [PPFP] Chaos Gate for Coding Agents & Benchmarks."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "TraceLite AI", email = "contact@tracelite.ai"}]
+requires-python = ">=3.8"
+keywords = ["ai-agents", "benchmark", "chaos-engineering", "counterfactual", "docker", "harbor", "posix", "rlvr"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://tracelite.ai"
+Repository = "https://github.com/TraceLite-AI/env-shift"
+Issues = "https://github.com/TraceLite-AI/env-shift/issues"
+
+[project.scripts]
+env-shift = "env_shift.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
