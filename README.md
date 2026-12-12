@@ -10,7 +10,7 @@
 
 ## Why `env-shift`?
 
-Standard coding benchmarks run inside uniform, permissive **"greenhouse" containers** (`root`, `umask 0022`, generous `ulimit`, full interactive `PATH`, clean `/tmp` and `HOME`). As demonstrated in **[TwinEnv-Bench](https://github.com/TraceLite-AI/TwinEnv-Bench)** and **Env-Arena-500** (15 orthogonal domains, 500 paired tasks, where `DeepSeek V4.1 Flash` drops from **59.4% Base → 18.0% Target, −41.4 pp**), agents that ace greenhouse benchmarks silently fail when a single realistic OS property shifts.
+Standard coding benchmarks run inside uniform, permissive **"greenhouse" containers** (`root`, `umask 0022`, generous `ulimit`, full interactive `PATH`, clean `/tmp` and `HOME`). As demonstrated in **[TwinEnv-Bench](https://github.com/TraceLite-AI/TwinEnv-Bench)** and our 15-domain counterfactual OS-shift evaluation suite (500 paired tasks, where `DeepSeek V4.1 Flash` drops from **59.4% Base → 18.0% Target, −41.4 pp**), agents that ace greenhouse benchmarks silently fail when a single realistic OS property shifts.
 
 **`env-shift` is Chaos Engineering for coding-agent benchmarks and CI harnesses:**
 - **Compile any upstream task** (SWE-bench, Terminal-Bench, DS-1000, SQL, Rust, Go, Excel, custom repos) into a controlled **Base vs. Target counterfactual twin pair** with one command.
@@ -81,7 +81,6 @@ See [CONTRIBUTING_OPERATOR.md](CONTRIBUTING_OPERATOR.md) to contribute real-worl
 
 ## TraceLite AI Ecosystem
 - **[TwinEnv-Bench](https://github.com/TraceLite-AI/TwinEnv-Bench)** — Counterfactual twin-environment benchmark (93 Verified tasks, 10,799 trials)
-- **[Env-Arena](https://github.com/TraceLite-AI/Env-Arena)** — Multi-domain counterfactual OS-shift arena (15 domains, 500 paired tasks, Gym & Harbor interface)
 - **[env-preflight](https://github.com/TraceLite-AI/env-preflight)** — Zero-dependency pre-flight OS reconnaissance & shadow verification MCP + Skill for coding agents
 - **[tracelite-forensics](https://github.com/TraceLite-AI/tracelite-forensics)** — Execution-trace forensics SDK, probing attribution, and counterfactual DPO pair exporter
 - **[TraceTrial-Bench](https://github.com/TraceLite-AI/TraceTrial-Bench)** — Model vs. harness execution forensics benchmark
